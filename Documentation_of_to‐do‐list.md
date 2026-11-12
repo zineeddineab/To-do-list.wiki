@@ -26,9 +26,9 @@ The application follows a decoupled client-side architecture divided into three 
 ## 4. Team Members & Roles
 | Member | GitHub Username | Primary Role & Wiki Responsibility |
 | :--- | :--- | :--- |
-| **Abada Zine Eddine Ahmed** | `@zineeddineab` | Project Architect, Infobox, & Module 1 Documentation |
-| **Terki Abdelhadi** | `@Abdelhadi09` | Page Templates, Module 2 Documentation, & Peer Review[cite: 1, 2] |
-| **Naib Raja** | `@naibraja` *(update handle)* | Module 3 Documentation, Internal Links, & Navigation Map[cite: 1, 2] |
+| **Abada Zine Eddine Ahmed** | `@zineeddineab` | Project Architect, Infobox, & Module 3 Documentation |
+| **Terki Abdelhadi** | `@Abdelhadi09` | Page Templates, Module 1 Documentation, & Peer Review[cite: 1, 2] |
+| **Naib Raja** | `@naibraja` *(update handle)* | Module 2 Documentation, Internal Links, & Navigation Map[cite: 1, 2] |
 
 ---
 
