@@ -33,7 +33,7 @@ The codebase is divided into three decoupled frontend layers:
 ### 🧩 Technical Modules
 * [📄 Module 1 - Input and Structure](Module-1---Input-and-Structure)
 * [🎨 Module 2 - CSS Styling and Design](Module-2---CSS-Styling-and-Design)
-* [⚙️ Module 3 - JavaScript Logic](⚙️ Module 3 : JavaScript)
+* [⚙️ Module 3 - JavaScript Logic](--⚙️ Module 3 : JavaScript)
 
 ### 🚀 Agile Management & Quality
 * [📋 Sprint Backlog](📋 Sprints & Backlog)
