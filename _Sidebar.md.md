@@ -12,3 +12,7 @@
 * [[Veille|🔍 Veille Technologique]]
 * [[Project Summary|📊 Page Récapitulative]]
 * [[Template - User Story|📝 Modèle User Story]]
+
+#### 🔗 Liens Utiles
+* [💻 Code Source (Dépôt GitHub)](https://github.com/zineeddineab/To-do-list)
+* [📊 Tableau Kanban](https://github.com/zineeddineab/To-do-list/projects)
