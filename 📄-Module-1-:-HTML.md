@@ -4,46 +4,60 @@ Module 1: HTML Structure and Organization
 
 This module covers the HTML structure of the To-Do List application. It explains how the page is organized using semantic HTML elements, how users enter tasks through an input form, and how tasks are displayed inside a list container.
 
-Module: 1 – HTML Structure and Organization
-Technology: HTML5
-Project: To-Do List Application
-Responsible Developer: Abdelhadi Terki
+- Module: 1 – HTML Structure and Organization
+- Technology: HTML5
+- Project: To-Do List Application
+- Responsible Developer: Abdelhadi Terki
+
+---
 
 2. Semantic HTML Structure
 
 Semantic HTML elements describe the purpose of different parts of a webpage. They make the code easier to understand, maintain, and navigate.
 
-The application uses the following elements:
+The application uses the following HTML elements:
 
-HTML Element| Purpose
-"<!DOCTYPE html>"| Declares the document as HTML5.
-"<html>"| Root element of the webpage.
-"<head>"| Contains metadata, the page title, and resource links.
-"<body>"| Contains the visible content of the application.
-"<header>"| Introduces the application and its title.
-"<main>"| Contains the primary application content.
-"<section>"| Groups related content, such as the task form and task list.
-"<form>"| Allows users to submit new tasks.
-"<ul>"| Contains the list of tasks.
-"<li>"| Represents an individual task.
-"<footer>"| Contains additional information at the bottom of the page.
-"<template>"| Defines the reusable HTML structure of a task.
+- "<!DOCTYPE html>": Declares the document as HTML5.
+- "<html>": The root element of the webpage.
+- "<head>": Contains metadata, the page title, and resource links.
+- "<body>": Contains the visible content of the application.
+- "<header>": Introduces the application and its title.
+- "<main>": Contains the primary application content.
+- "<section>": Groups related content, such as the task form and task list.
+- "<form>": Allows users to submit new tasks.
+- "<ul>": Contains the list of tasks.
+- "<li>": Represents an individual task.
+- "<footer>": Contains additional information at the bottom of the page.
+- "<template>": Defines a reusable HTML structure for a task.
 
 2.1 General Page Structure
 
 The page is organized into three main areas:
 
-1. Header: Displays the application title.
-2. Main content: Contains the task input form and the task list.
-3. Footer: Displays additional application information.
+Header
+
+- Displays the application title.
+
+Main Content
+
+- Contains the task input form.
+- Contains the task list.
+
+Footer
+
+- Displays additional application information.
 
 This organization separates the different responsibilities of the interface and makes future modifications easier.
+
+---
 
 3. Task Input Form
 
 The task input form allows users to enter new tasks.
 
 3.1 HTML Implementation
+
+The following code represents the structure of the task input form:
 
 <section class="task-form-section">
     <h2>Add a New Task</h2>
@@ -68,15 +82,41 @@ The task input form allows users to enter new tasks.
 
 3.2 Explanation of the Form Elements
 
-Element / Attribute| Description
-"<form>"| Groups the input and submit button.
-"<label>"| Provides an accessible description for the input.
-"type="text""| Allows users to enter text.
-"id="task-input""| Identifies the input for JavaScript and CSS.
-"placeholder"| Displays an example or instruction inside the input.
-"maxlength="150""| Limits the task description to 150 characters.
-"required"| Prevents submission when the input is empty.
-"type="submit""| Makes the button submit the form.
+Form ("<form>")
+
+- Groups the input field and submit button.
+- Provides the structure for submitting a new task.
+
+Label ("<label>")
+
+- Provides an accessible description for the input.
+- Connects to the input using the "for" attribute.
+
+Input ("<input>")
+
+- Allows users to enter a task description.
+- Uses "type="text"" to accept text.
+
+Input ID ("id="task-input"")
+
+- Identifies the input element.
+- Allows JavaScript and CSS to access it.
+
+Placeholder ("placeholder")
+
+- Displays an instruction inside the input field.
+
+Maximum Length ("maxlength="150"")
+
+- Limits the task description to 150 characters.
+
+Required Attribute ("required")
+
+- Prevents submission when the input is empty.
+
+Submit Button ("type="submit"")
+
+- Allows the user to submit the form.
 
 3.3 Form Behavior
 
@@ -89,6 +129,8 @@ The expected workflow is:
 3. The form submits.
 4. JavaScript reads the input value.
 5. A new task is created and added to the task list.
+
+---
 
 4. Task List Container
 
@@ -112,13 +154,29 @@ The task list container displays all tasks created by the user.
 
 4.2 Explanation of the List Elements
 
-Element| Description
-"<section>"| Groups the task list and its related information.
-"<h2>"| Identifies the section as the task list.
-"#empty-state"| Displays a message when there are no tasks.
-"<ul>"| Acts as the container for all tasks.
-"#task-list"| Provides a unique identifier for JavaScript.
-"#task-count"| Displays the current number of tasks.
+Section ("<section>")
+
+- Groups the task list and its related information.
+
+Heading ("<h2>")
+
+- Identifies the section as the task list.
+
+Empty State ("id="empty-state"")
+
+- Displays a message when there are no tasks.
+
+Unordered List ("<ul>")
+
+- Acts as the container for all tasks.
+
+Task List ID ("id="task-list"")
+
+- Provides a unique identifier for JavaScript.
+
+Task Counter ("id="task-count"")
+
+- Displays the current number of tasks.
 
 4.3 Individual Task Structure
 
@@ -136,7 +194,13 @@ Each task is represented by an HTML list item ("<li>"). It contains a checkbox, 
     </button>
 </li>
 
-The checkbox allows users to mark tasks as completed. The text displays the task description, while the delete button provides a way to remove the task.
+The elements have the following responsibilities:
+
+- Checkbox: Allows users to mark tasks as completed.
+- Task Text: Displays the task description.
+- Delete Button: Provides a way to remove the task.
+
+---
 
 5. HTML Template
 
@@ -170,25 +234,36 @@ JavaScript can:
 
 This avoids repeating the same HTML code for every task.
 
+---
+
 6. HTML and JavaScript Integration
 
 HTML provides the elements, while JavaScript accesses them through their IDs and classes.
 
-The following table summarizes the main integration points:
+The following selectors are used to connect the HTML structure with JavaScript:
 
-HTML Selector| Purpose
-"#task-form"| Accesses the task submission form.
-"#task-input"| Reads the task description.
-"#add-task-btn"| Identifies the submit button.
-"#task-list"| Provides access to the task container.
-"#task-template"| Provides the reusable task structure.
-"#empty-state"| Controls the empty-list message.
-"#task-count"| Updates the displayed task count.
-".task-checkbox"| Identifies task completion checkboxes.
-".task-text"| Identifies the task description.
-".delete-task-btn"| Identifies task deletion buttons.
+Form and Input
 
-Important: JavaScript selectors must match the IDs and classes defined in the HTML. If the names are different, the JavaScript code will not correctly access the elements.
+- "#task-form": Accesses the task submission form.
+- "#task-input": Reads the task description.
+- "#add-task-btn": Identifies the submit button.
+
+Task List
+
+- "#task-list": Provides access to the task container.
+- "#task-template": Provides the reusable task structure.
+- "#empty-state": Controls the empty-list message.
+- "#task-count": Updates the displayed task count.
+
+Individual Task Elements
+
+- ".task-checkbox": Identifies task completion checkboxes.
+- ".task-text": Identifies the task description.
+- ".delete-task-btn": Identifies task deletion buttons.
+
+«Important: JavaScript selectors must match the IDs and classes defined in the HTML. If the names are different, JavaScript will not correctly access the elements.»
+
+---
 
 7. Accessibility Considerations
 
@@ -202,6 +277,8 @@ The HTML structure follows several accessibility practices:
 - Use native HTML form validation through attributes such as "required".
 
 These practices make the application easier to navigate and understand.
+
+---
 
 8. Conclusion
 
