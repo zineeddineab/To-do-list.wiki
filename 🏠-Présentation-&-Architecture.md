@@ -33,11 +33,11 @@ The codebase is divided into three decoupled frontend layers:
 ### 🧩 Technical Modules
 * [📄 Module 1 - Input and Structure](Module-1---Input-and-Structure)
 * [🎨 Module 2 - CSS Styling and Design](Module-2---CSS-Styling-and-Design)
-* [⚙️ Module 3 - JavaScript Logic](--⚙️ Module 3 : JavaScript)
+* [⚙️ Module 3 - JavaScript Logic](⚙%EF%B8%8F-Module-3-%3A-JavaScript)
 
 ### 🚀 Agile Management & Quality
-* [📋 Sprint Backlog](📋 Sprints & Backlog)
-* [🧪 Cahier de Tests](🧪 Cahier de Tests)
-* [🔍 Veille Technologique](🔍 Veille Technologique)
-* [📊 Project Summary](📊 Project Summary)
-* [📝 Template - User Story](📝 Template User Story)
+* [📋 Sprint Backlog](📋-Sprints-%26-Backlog)
+* [🧪 Cahier de Tests](🧪-Cahier-de-Tests)
+* [🔍 Veille Technologique](🔍-Veille-Technologique)
+* [📊 Project Summary](📊-Project-Summary)
+* [📝 Template - User Story](📝-Template-User-Story)
