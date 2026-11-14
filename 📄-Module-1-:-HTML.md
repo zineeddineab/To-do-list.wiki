@@ -9,7 +9,7 @@ This module covers the HTML foundation of the Interactive To-Do List application
 
 The HTML structure is designed to work independently from the CSS styling and JavaScript functionality, allowing the three team members to collaborate without unnecessary conflicts.
 
-# **2. Semantic HTML Structure**
+# 2. Semantic HTML Structure
 
 The application uses semantic HTML5 elements to organize its content according to its purpose.
 
