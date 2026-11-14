@@ -3,13 +3,13 @@ Module: 1 — HTML Structure
 Author: Abdelhadi Terki
 Technology: HTML5
 
-**# 1. Introduction**
+1. Introduction
 
 This module covers the HTML foundation of the Interactive To-Do List application. HTML5 is responsible for defining the structure of the application, organizing its content, providing form elements, and creating containers where tasks will be displayed.
 
 The HTML structure is designed to work independently from the CSS styling and JavaScript functionality, allowing the three team members to collaborate without unnecessary conflicts.
 
-# 2. Semantic HTML Structure
+2. Semantic HTML Structure
 
 The application uses semantic HTML5 elements to organize its content according to its purpose.
 
@@ -45,7 +45,7 @@ The main application is organized as follows:
 
 This organization improves readability, accessibility, and maintainability.
 
-**# 3. Task Input Form**
+3. Task Input Form
 
 The task creation form allows users to enter a description and submit it.
 
@@ -63,7 +63,7 @@ The input is connected to its label using the "for" and "id" attributes. This im
 
 The HTML defines the form structure; JavaScript is responsible for handling submission and creating the task.
 
-**# 4. Task List Containers**
+4. Task List Containers
 
 The application uses an unordered list ("<ul>") to represent the user's tasks.
 
@@ -94,7 +94,7 @@ Two additional elements support the task list:
 
 JavaScript is responsible for updating these elements when tasks are added or deleted.
 
-**# 5. Accessibility Considerations**
+5. Accessibility Considerations
 
 The HTML structure includes several accessibility improvements:
 
@@ -105,7 +105,7 @@ The HTML structure includes several accessibility improvements:
 - The task list uses native list semantics.
 - The document language is declared through "lang="en"".
 
-**# 6. Integration with CSS and JavaScript**
+6. Integration with CSS and JavaScript
 
 The HTML page references:
 
@@ -130,7 +130,7 @@ Selector| Responsibility
 
 These selectors should remain consistent across the HTML and JavaScript files.
 
-**# 7. Conclusion**
+7. Conclusion
 
 Module 1 establishes the structural foundation of the To-Do List application. Through semantic HTML5 elements, accessible form controls, and reusable task containers, the application provides a clear structure for the CSS and JavaScript modules.
 
