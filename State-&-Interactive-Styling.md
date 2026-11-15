@@ -22,4 +22,4 @@
 * [ ] Critère 4 : L'affichage reste lisible sur ordinateur et tablette.
 
 ## 3. Validation & Tests
-* **Test associé :** [Aller au test correspondant](Tests#test-us-04)
+* **Test associé :** [TST-04 dans la page Tests](Tests)
