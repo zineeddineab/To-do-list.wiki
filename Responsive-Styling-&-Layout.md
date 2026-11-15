@@ -22,4 +22,4 @@
 * [ ] Critère 4 : Une tâche terminée a un aspect différent (texte barré, bordure verte).
 
 ## 3. Validation & Tests
-* **Test associé :** [Aller au test correspondant](Tests#test-us-03)
+* **Test associé :** [TST-03 dans la page Tests](Tests)
