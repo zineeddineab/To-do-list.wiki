@@ -16,7 +16,7 @@ The project was built collaboratively by a team of three engineering students, d
 
 * **Abada Zine Eddine Ahmed** : Lead JavaScript Developer & Project Architect (Responsible for [⚙️ Module 3 - JavaScript Logic](⚙%EF%B8%8F-Module-3-%3A-JavaScript), DOM manipulation, event handling, and core script integration).
 * **Terki Abdelhadi** : Lead HTML Developer (Responsible for [[Module 1 - Input and Structure]](📄-Module-1-%3A-HTML), semantic markup, and page templates).
-* **Naib Raja** : Lead CSS Developer (Responsible for [[Module 2 - CSS Styling and Design]], responsive layout, and visual styling).
+* **Naib Raja** : Lead CSS Developer (Responsible for [[Module 2 - CSS Styling and Design]](🎨-Module-2-%3A-CSS), responsive layout, and visual styling).
 
 ## 3. Architecture & Technical Stack
 The application relies on a clean, modular frontend architecture without external frameworks:
