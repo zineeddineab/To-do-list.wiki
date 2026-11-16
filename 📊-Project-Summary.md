@@ -15,7 +15,7 @@ The **To-Do List** project is a collaborative web application designed to help u
 The project was built collaboratively by a team of three engineering students, dividing responsibilities by modules and layers:
 
 * **Abada Zine Eddine Ahmed** : Lead JavaScript Developer & Project Architect (Responsible for [⚙️ Module 3 - JavaScript Logic](⚙%EF%B8%8F-Module-3-%3A-JavaScript), DOM manipulation, event handling, and core script integration).
-* **Terki Abdelhadi** : Lead HTML Developer (Responsible for [[Module 1 - Input and Structure]], semantic markup, and page templates).
+* **Terki Abdelhadi** : Lead HTML Developer (Responsible for [[Module 1 - Input and Structure]](📄-Module-1-%3A-HTML), semantic markup, and page templates).
 * **Naib Raja** : Lead CSS Developer (Responsible for [[Module 2 - CSS Styling and Design]], responsive layout, and visual styling).
 
 ## 3. Architecture & Technical Stack
